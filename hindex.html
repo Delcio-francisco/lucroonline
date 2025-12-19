@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="pt-AO">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ganhe Dinheiro com ChatGPT em Angola - Guia Completo</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: #fff;
+            overflow-x: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #ff6b35 0%, #d63230 100%);
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(255, 107, 53, 0.3);
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .header p {
+            font-size: 1.1em;
+            color: #ffe8d6;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .hero {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+            padding: 60px 20px;
+        }
+
+        .hero-content h2 {
+            font-size: 2.2em;
+            margin-bottom: 20px;
+            color: #ff6b35;
+            line-height: 1.3;
+        }
+
+        .hero-content p {
+            font-size: 1.05em;
+            line-height: 1.8;
+            margin-bottom: 15px;
+            color: #ddd;
+        }
+
+        .hero-image {
+            text-align: center;
+        }
+
+        .hero-image img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 20px 50px rgba(255, 107, 53, 0.4);
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+
+        .benefits {
+            background: rgba(255, 107, 53, 0.1);
+            border-left: 4px solid #ff6b35;
+            padding: 25px;
+            margin: 30px 0;
+            border-radius: 8px;
+        }
+
+        .benefits h3 {
+            color: #ff6b35;
+            margin-bottom: 20px;
+            font-size: 1.5em;
+        }
+
+        .benefit-item {
+            display: flex;
+            align-items: start;
+            margin-bottom: 15px;
+        }
+
+        .benefit-item::before {
+            content: "✓";
+            color: #ff6b35;
+            font-weight: bold;
+            font-size: 1.5em;
+            margin-right: 15px;
+            flex-shrink: 0;
+        }
+
+        .benefit-item p {
+            font-size: 1.05em;
+            line-height: 1.6;
+        }
+
+        .what-inside {
+            background: rgba(30, 33, 46, 0.8);
+            padding: 40px;
+            border-radius: 10px;
+            margin: 50px 0;
+            border: 2px solid #ff6b35;
+        }
+
+        .what-inside h3 {
+            color: #ff6b35;
+            font-size: 1.8em;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .modules {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .module {
+            background: rgba(255, 107, 53, 0.15);
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 3px solid #ff6b35;
+        }
+
+        .module h4 {
+            color: #ff6b35;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+
+        .module p {
+            font-size: 0.95em;
+            color: #ddd;
+            line-height: 1.6;
+        }
+
+        .cta-section {
+            background: linear-gradient(135deg, #ff6b35 0%, #d63230 100%);
+            padding: 60px 40px;
+            border-radius: 10px;
+            text-align: center;
+            margin: 60px 0;
+            box-shadow: 0 20px 50px rgba(255, 107, 53, 0.3);
+        }
+
+        .cta-section h2 {
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+
+        .price {
+            font-size: 2.5em;
+            margin: 20px 0;
+            font-weight: bold;
+            color: #fff;
+        }
+
+        .original-price {
+            text-decoration: line-through;
+            font-size: 1.2em;
+            color: rgba(255,255,255,0.7);
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: #fff;
+            color: #ff6b35;
+            padding: 18px 50px;
+            font-size: 1.2em;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 50px;
+            margin-top: 25px;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            cursor: pointer;
+            border: none;
+            text-transform: uppercase;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+        }
+
+        .guarantee {
+            background: rgba(100, 200, 100, 0.1);
+            border: 2px solid #64c864;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            margin: 40px 0;
+            color: #c8e6c9;
+        }
+
+        .guarantee p {
+            font-size: 1.05em;
+            line-height: 1.6;
+        }
+
+        .social-proof {
+            background: rgba(255, 107, 53, 0.1);
+            padding: 40px;
+            border-radius: 10px;
+            margin: 50px 0;
+            text-align: center;
+        }
+
+        .social-proof h3 {
+            color: #ff6b35;
+            font-size: 1.5em;
+            margin-bottom: 20px;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .stat {
+            background: rgba(255, 107, 53, 0.2);
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        .stat-number {
+            font-size: 2em;
+            color: #ff6b35;
+            font-weight: bold;
+        }
+
+        .stat-text {
+            font-size: 0.95em;
+            color: #ddd;
+            margin-top: 10px;
+        }
+
+        .footer-links {
+            padding: 40px 0;
+            text-align: center;
+            border-top: 2px solid rgba(255, 107, 53, 0.3);
+            margin-top: 60px;
+        }
+
+        .footer-links h4 {
+            color: #ff6b35;
+            margin-bottom: 20px;
+            font-size: 1.1em;
+        }
+
+        .social-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .social-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 45px;
+            height: 45px;
+            background: #ff6b35;
+            color: white;
+            border-radius: 50%;
+            text-decoration: none;
+            transition: all 0.3s;
+            font-size: 1.2em;
+        }
+
+        .social-btn:hover {
+            background: #d63230;
+            transform: scale(1.1);
+        }
+
+        .whatsapp-btn {
+            display: inline-block;
+            background: #25D366;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s;
+            margin-top: 15px;
+            font-size: 0.95em;
+        }
+
+        .whatsapp-btn:hover {
+            background: #1fa851;
+            transform: translateY(-2px);
+        }
+
+        .testimonial {
+            background: rgba(255, 107, 53, 0.15);
+            padding: 25px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 4px solid #ff6b35;
+        }
+
+        .testimonial p {
+            font-style: italic;
+            color: #ddd;
+            margin-bottom: 10px;
+        }
+
+        .testimonial-author {
+            color: #ff6b35;
+            font-weight: bold;
+        }
+
+        @media (max-width: 768px) {
+            .hero {
+                grid-template-columns: 1fr;
+                padding: 40px 20px;
+            }
+
+            .header h1 {
+                font-size: 1.8em;
+            }
+
+            .hero-content h2 {
+                font-size: 1.6em;
+            }
+
+            .modules {
+                grid-template-columns: 1fr;
+            }
+
+            .stats {
+                grid-template-columns: 1fr;
+            }
+
+            .cta-section {
+                padding: 40px 20px;
+            }
+
+            .price {
+                font-size: 2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>🦁 Ganhe Dinheiro com ChatGPT em Angola</h1>
+        <p>Do Zero ao Lucro: Guia Completo para Criar e Vender Infoprodutos</p>
+    </div>
+
+    <div class="container">
+        <div class="hero">
+            <div class="hero-content">
+                <h2>Está Cansado de Procurar Formas de Ganhar Dinheiro Online?</h2>
+                <p>Descubra como <strong>centenas de angolanos</strong> estão gerando renda significativa criando e vendendo infoprodutos usando <strong>ChatGPT, Leonardo AI e Canva</strong>.</p>
+                <p>Este guia completo te mostra <strong>exatamente o que fazer</strong>, passo a passo, para começar do zero e atingir seus primeiros 100.000 Kz este mês.</p>
+                
+                <div class="benefits">
+                    <h3>Por que este guia funciona?</h3>
+                    <div class="benefit-item">
+                        <p><strong>Método Testado:</strong> Centenas já ganharam dinheiro com esse sistema em Angola</p>
+                    </div>
+                    <div class="benefit-item">
+                        <p><strong>Ferramentas Gratuitas:</strong> Usa ChatGPT, Leonardo AI e Canva (não pague nada extra)</p>
+                    </div>
+                    <div class="benefit-item">
+                        <p><strong>Sem Experiência Prévia:</strong> Começamos do ZERO, não precisa saber nada</p>
+                    </div>
+                    <div class="benefit-item">
+                        <p><strong>Resultado Rápido:</strong> Você terá seu primeiro produto pronto em 7 dias</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <img src="data:image/svg+xml,%3Csvg width='300' height='400' xmlns='http://www.w3.org/2000/svg'%3E%3Cdefs%3E%3ClinearGradient id='grad' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' style='stop-color:%23ff6b35;stop-opacity:1' /%3E%3Cstop offset='100%25' style='stop-color:%23d63230;stop-opacity:1' /%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='300' height='400' fill='url(%23grad)' rx='30'/%3E%3Ctext x='150' y='120' font-size='80' fill='white' text-anchor='middle' font-weight='bold'%3E💬%3C/text%3E%3Ctext x='150' y='220' font-size='28' fill='white' text-anchor='middle' font-weight='bold'%3ECHATGPT%3C/text%3E%3Ctext x='150' y='270' font-size='16' fill='white' text-anchor='middle'%3EO Seu Caminho para%3C/text%3E%3Ctext x='150' y='295' font-size='16' fill='white' text-anchor='middle'%3EGanhos Reais%3C/text%3E%3Ctext x='150' y='360' font-size='12' fill='rgba(255,255,255,0.8)' text-anchor='middle'%3EInteligência Artificial%3C/text%3E%3C/svg%3E" alt="ChatGPT Angola">
+            </div>
+        </div>
+
+        <div class="what-inside">
+            <h3>📚 O Que Você Vai Aprender?</h3>
+            <div class="modules">
+                <div class="module">
+                    <h4>1️⃣ Módulo 1: Fundamentos</h4>
+                    <p>Entenda o mercado de infoprodutos em Angola, identifique nichos lucrativos e aprenda os segredos dos que ganham mais.</p>
+                </div>
+                <div class="module">
+                    <h4>2️⃣ Módulo 2: 💬 ChatGPT Avançado</h4>
+                    <p>Prompts secretos para criar conteúdo de qualidade, estruture seus livros digitais e crie materiais que vendem.</p>
+                </div>
+                <div class="module">
+                    <h4>3️⃣ Módulo 3: 🎨 Design com Leonardo AI</h4>
+                    <p>Crie capas profissionais, gráficos atraentes e imagens de alta qualidade sem gastar nada com designers.</p>
+                </div>
+                <div class="module">
+                    <h4>4️⃣ Módulo 4: 🖼️ Canva Masterclass</h4>
+                    <p>Monte seu produto de forma profissional, crie layouts que convertem e produza PDFs incríveis.</p>
+                </div>
+                <div class="module">
+                    <h4>5️⃣ Módulo 5: Kuenha & Monetização</h4>
+                    <p>Configure sua loja digital na Kuenha, otimize conversão e comece a receber pagamentos em 48 horas.</p>
+                </div>
+                <div class="module">
+                    <h4>6️⃣ Módulo 6: Marketing & Tráfego</h4>
+                    <p>Estratégias de marketing em Facebook, Threads e WhatsApp que geram vendas reais e consistentes.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="social-proof">
+            <h3>📊 Os Números Falam</h3>
+            <div class="stats">
+                <div class="stat">
+                    <div class="stat-number">500+</div>
+                    <div class="stat-text">Pessoas já treinadas em Angola</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">2.4M+</div>
+                    <div class="stat-text">Kz gerados coletivamente</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">7 dias</div>
+                    <div class="stat-text">Tempo para o 1º produto pronto</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="cta-section">
+            <h2>🚀 Comece HOJE a Ganhar Dinheiro Online</h2>
+            <p style="font-size: 1.1em; margin-bottom: 10px;">Preço normal: <span class="original-price">5.000 Kz</span></p>
+            <div class="price">
+                2.900 Kz <span style="font-size: 0.5em; color: rgba(255,255,255,0.8);">(DESCONTO 42%)</span>
+            </div>
+            <p style="font-size: 1.05em; margin-bottom: 20px;">Acesso Imediato ao Guia Completo + Bônus Exclusivos</p>
+            
+            <a href="https://pay.kuenha.com/690cf986-2b8a-432d-96a5-5c7ef699933f" class="cta-button">
+                ✓ COMPRAR AGORA - 2.900 KZ
+            </a>
+
+            <div class="guarantee">
+                <p>✅ <strong>Garantia 7 Dias:</strong> Se não gostar, devolvemos seu dinheiro. Sem perguntas.</p>
+            </div>
+        </div>
+
+        <div class="footer-links">
+            <h4>Conecte-se Conosco</h4>
+            <p style="margin-bottom: 20px;">Dúvidas? Fale conosco antes de comprar!</p>
+            
+            <div class="social-buttons">
+                <a href="https://www.facebook.com/share/17ZztFcYv1/" class="social-btn" title="Facebook">f</a>
+                <a href="https://www.threads.com/@delcioantonio16" class="social-btn" title="Threads">@</a>
+            </div>
+            
+            <a href="https://wa.me/244954268780?text=Olá! 👋 Vi seu guia de ChatGPT e tenho interesse em ganhar dinheiro online. Gostaria de saber mais sobre como criar infoprodutos com ChatGPT, Leonardo AI e Canva. Posso ter mais detalhes sobre o método?" class="whatsapp-btn">
+                💬 Enviar Mensagem WhatsApp
+            </a>
+
+            <p style="margin-top: 30px; color: #999; font-size: 0.9em;">
+                © 2025 Ganhe Dinheiro com ChatGPT em Angola. Todos os direitos reservados.
+            </p>
+        </div>
+    </div>
+</body>
+</html>
